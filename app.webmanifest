@@ -1,0 +1,1 @@
+{ "name": "Meine Seite", "short_name": "Meine Seite", "lang": "de", "id": "./", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#fbf6f2", "theme_color": "#fbf6f2" }
